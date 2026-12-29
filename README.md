@@ -2,7 +2,7 @@
 
 `Shortswords++`はショートソードを追加するtModLoaderのModです。
 
-このプロジェクトは`Shortswords+`（ https://github.com/msb165/ShortswordsPlus ）をForkして作成しました。
+このプロジェクトは`Shortswords+`（ https://github.com/msb165/ShortswordsPlus ）をForkして作成しています。
 
 最新のtModLoaderへの対応・リバランス・より多くのショートソードの追加を行う予定です。
 
@@ -26,7 +26,7 @@ Blade of Grassがv1.4.4で葉を飛ばすようになったので、こちらも
 
 ドロップ確率を下げる。
 
-振りを速くしてもいいかも。
+それに伴って性能を強化する。
 
 ## Moonlight
 
@@ -34,7 +34,11 @@ Blade of Grassがv1.4.4で葉を飛ばすようになったので、こちらも
 
 スケルトロンのドロップにする理由は、バニラのスケルトンのドロップは他のボスに比べて見劣りしていて、スケルトロンの討伐=ダンジョンに入るための儀式になりがちで寂しいから。
 
-それに伴って性能を強化する。イメージとしては、入手次期が同じMuramasaのような感じに。
+それに伴って性能を強化する。
+
+## Molten Shortsword
+
+刀身を大きくする。
 
 ## Saw Blade
 
