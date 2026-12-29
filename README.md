@@ -10,7 +10,7 @@
 
 ## Cactus Shortsword
 
-Keep
+Keep.
 
 ## Frozen Shortsword
 
@@ -32,7 +32,42 @@ Blade of Grassがv1.4.4で葉を飛ばすようになったので、こちらも
 
 スケルトロンのドロップにする。
 
-スケルトロンのドロップにする理由は、バニラのスケルトンのドロップは他のボスに比べて見劣りしていて、  
-スケルトロンの討伐=ダンジョンに入るための儀式になりがちで寂しいから。
+スケルトロンのドロップにする理由は、バニラのスケルトンのドロップは他のボスに比べて見劣りしていて、スケルトロンの討伐=ダンジョンに入るための儀式になりがちで寂しいから。
 
 それに伴って性能を強化する。イメージとしては、入手次期が同じMuramasaのような感じに。
+
+## Saw Blade
+
+Delete.
+
+## Daylight's Abomination
+
+Keep.
+
+ただし、素材のMoonlightの入手次期が後ろにずれるので制作コストは増。
+
+# 追加するショートソードの方針メモ
+
+## Butterfly Knife
+
+Flymealのショートソード版。
+
+Gold Shortsword or Platinum Shortsword + 任意のButterflyでクラフト。
+
+*Floats like a butterfly, stabs like a knife. Can hurt friendly NPCs.*
+
+## Kodachi
+
+旅商人から購入。性能は旧Arkhalisと同等。
+
+## Resonance Rapier
+
+Demonite Barでクラフト。刺突がヒットすると斬撃を追加でヒットさせる。
+
+*Successful thrusts resonate with a secondary slash.*
+
+## Bloody Boner
+
+Crimtane Barでクラフト。血塗られた骨すき包丁。デバフ「Blood Butchered」を付与。
+
+*It's a boning knife. What did you think it was?*
