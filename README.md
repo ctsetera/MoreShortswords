@@ -54,6 +54,8 @@ Flymealのショートソード版。
 
 Gold Shortsword or Platinum Shortsword + 任意のButterflyでクラフト。
 
+Butterfly Knifeという名前だが、柄と鍔にあたる部分には蝶があしらわれているキュートなショートソード。
+
 *Floats like a butterfly, stabs like a knife. Can hurt friendly NPCs.*
 
 ## Kodachi
@@ -62,12 +64,16 @@ Gold Shortsword or Platinum Shortsword + 任意のButterflyでクラフト。
 
 ## Resonance Rapier
 
-Demonite Barでクラフト。刺突がヒットすると斬撃を追加でヒットさせる。
+Demonite Barでクラフト。刺突をヒットさせると、追加で斬撃をヒット。
+
+その名の通り、レイピアの形状をしている。
 
 *Successful thrusts resonate with a secondary slash.*
 
 ## Bloody Boner
 
-Crimtane Barでクラフト。血塗られた骨すき包丁。デバフ「Blood Butchered」を付与。
+Crimtane Barでクラフト。デバフ「Blood Butchered」を付与。
+
+血塗られた骨すき包丁。骨すき包丁は英語で「Boning knife」。「Boner」はスラングで**アレ**な意味があるので子供は検索しないように。
 
 *It's a boning knife. What did you think it was?*
