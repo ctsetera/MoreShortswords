@@ -26,7 +26,7 @@ Blade of Grassがv1.4.4で葉を飛ばすようになったので、こちらも
 
 ドロップ確率を下げる。
 
-それに伴って性能を強化する。
+それに伴って性能を調整。
 
 ## Moonlight
 
@@ -46,7 +46,9 @@ Delete.
 
 ## Daylight's Abomination
 
-Keep.
+性能はそのまま。
+
+必要な素材をFrozen Shortsword + Shortsword of Glass + Molten Shortsword + Moonlightにする。
 
 ただし、素材のMoonlightの入手次期が後ろにずれるので制作コストは増。
 
@@ -64,7 +66,7 @@ Butterfly Knifeという名前だが、柄と鍔にあたる部分には蝶が�
 
 ## Kodachi
 
-旅商人から購入。性能は旧Arkhalisと同等。
+旅商人から購入。性能はTerragrimと同等。
 
 ## Resonance Rapier
 
@@ -81,6 +83,10 @@ Crimtane Barでクラフト。デバフ「Blood Butchered」を付与。
 血塗られた骨すき包丁。骨すき包丁は英語で「Boning knife」。「Boner」はスラングで**アレ**な意味があるので子供は検索しないように。
 
 *It's a boning knife. What did you think it was?*
+
+## Diamond Cutter
+
+Diamondを素材にHardmode Anvilでクラフト。性能はArkhalisと同等。見た目はカッターナイフ。
 
 ## Tidal Wiper
 
@@ -146,6 +152,6 @@ Kodachi + Ectoplasmでクラフト。
 
 某STGに登場するキャラの愛刀のひとつをモチーフにした武器。
 
-Terragrim系統の、より強力な武器。
+少し強化されたArkhalis + 一定間隔で射出されるノックバック高めの斬撃。
 
 *Cuts through hesitation itself.*
