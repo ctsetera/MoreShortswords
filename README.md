@@ -50,7 +50,7 @@ Delete.
 
 必要な素材をFrozen Shortsword + Shortsword of Glass + Molten Shortsword + Moonlightにする。
 
-素材のMoonlightの入手次期が後ろにずれることもあって政策コストは微増。
+素材のMoonlightの入手次期が後ろにずれることもあって製作コストは微増。
 
 # 追加するショートソードの方針メモ
 
