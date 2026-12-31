@@ -42,7 +42,13 @@ Blade of Grassがv1.4.4で葉を飛ばすようになったので、こちらも
 
 ## Saw Blade
 
-Delete.
+Iron Bar or Lead Barでクラフトできるようにする。
+
+モーションはそのまま、マウスカーソルの方向に突き出せるようにする。
+
+ノックバックはゼロ・Modifierによる大きさの変更も受けない。
+
+手数を増やし、単純なDPSでは、Iron ShortswordやLead Shortswordを上回るような調整にする。
 
 ## Daylight's Abomination
 
