@@ -48,7 +48,9 @@ Iron Bar or Lead Barでクラフトできるようにする。
 
 ノックバックはゼロ・Modifierによる大きさの変更も受けない。
 
-手数を増やし、単純なDPSでは、Iron ShortswordやLead Shortswordを上回るような調整にする。
+入手次期が序盤になるため、ダメージを一桁台まで小さくする。その代わり、手数を増やす。
+
+単純なDPSではIron ShortswordやLead Shortswordを上回るような調整にする。
 
 ## Daylight's Abomination
 
