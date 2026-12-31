@@ -38,7 +38,7 @@ Blade of Grassがv1.4.4で葉を飛ばすようになったので、こちらも
 
 ## Molten Shortsword
 
-刀身を大きくする。
+刀身を大きくする。性能はv1.4.4以降のVlcanoの性能に寄せる。
 
 ## Saw Blade
 
