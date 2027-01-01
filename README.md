@@ -1,6 +1,6 @@
-# Shortswords++
+# MoreShortswords
 
-`Shortswords++`はショートソードを追加するtModLoaderのModです。
+`MoreShortswords`はショートソードを追加するtModLoaderのModです。
 
 このプロジェクトは`Shortswords+`（ https://github.com/msb165/ShortswordsPlus ）v0.8をForkして作成しています。
 
