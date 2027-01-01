@@ -40,7 +40,7 @@ Blade of Grassがv1.4.4で葉を飛ばすようになったので、こちらも
 
 刀身を大きくする。
 
-性能はv1.4.4以降のVlcanoの性能に寄せる。
+性能はv1.4.4以降のVolcanoの性能に寄せる。
 
 ## Saw Blade
 
@@ -80,7 +80,7 @@ Butterfly Knifeという名前だが、柄と鍔にあたる部分には蝶が�
 
 旅商人 or 新月のスケルトン商人から購入。
 
-性能は旧Arkhalisと同等。
+性能はTerragrimと同等。
 
 ## Resonance Rapier
 
@@ -116,13 +116,7 @@ Hardmode Forgeで、Silk + Gelを素材にしてCarbon Fiberをクラフト。
 
 Hardmode Anvilで、Carbon Fiber + Soul of Frightを素材にしてCarbon Cutterをクラフト。
 
-性能は現行のArkhalisと同等。
-
-振るとランダムな方向に赤いレーザーを飛ばす。
-
-レーザーには弱い光源効果があり。
-
-レーザーのダメージ・ノックバックは控えめ。
+性能はArkhalisと同等。
 
 ## Deadeye
 
