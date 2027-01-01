@@ -2,7 +2,7 @@
 
 `Shortswords++`はショートソードを追加するtModLoaderのModです。
 
-このプロジェクトは`Shortswords+`（ https://github.com/msb165/ShortswordsPlus ）をForkして作成しています。
+このプロジェクトは`Shortswords+`（ https://github.com/msb165/ShortswordsPlus ）v0.8をForkして作成しています。
 
 最新のtModLoaderへの対応・リバランス・より多くのショートソードの追加を行う予定です。
 
@@ -50,7 +50,7 @@ Iron Bar or Lead Barでクラフトできるようにする。
 
 ノックバックはゼロ・Modifierによる大きさの変更も受けない。
 
-入手次期が序盤になるため、ダメージを一桁台まで小さくする。その代わり、手数を増やす。
+入手次期が序盤になるため、ダメージを抑える。
 
 単純なDPSではIron ShortswordやLead Shortswordを上回るような調整にする。
 
@@ -61,6 +61,8 @@ Iron Bar or Lead Barでクラフトできるようにする。
 必要な素材をFrozen Shortsword + Shortsword of Glass + Molten Shortsword + Moonlightにする。
 
 素材のMoonlightの入手次期が後ろにずれることもあって製作コストは微増。
+
+追加するResonance Rapier・Bloody Bonerが実装できたら、Frozen Shortswordの代わりにこれらを素材にする。
 
 # 追加するショートソードの方針メモ
 
@@ -76,7 +78,9 @@ Butterfly Knifeという名前だが、柄と鍔にあたる部分には蝶が�
 
 ## Kodachi
 
-旅商人から購入。性能はTerragrimと同等。
+旅商人 or 新月のスケルトン商人から購入。
+
+性能は旧Arkhalisと同等。
 
 ## Resonance Rapier
 
@@ -94,9 +98,49 @@ Crimtane Barでクラフト。デバフ「Blood Butchered」を付与。
 
 *It's a boning knife. What did you think it was?*
 
-## Diamond Cutter
+## Wanderer's Sword
 
-Diamondを素材にHardmode Anvilでクラフト。性能はArkhalisと同等。見た目はカッターナイフ。
+Spider Fang ＋ Soul of Nightでクラフト。
+
+某メトロイドヴァニアの主人公の武器をモチーフにした武器。
+
+右クリックで下切り。
+
+下切りのクールタイムはそれなりにある。
+
+下切りをヒットさせるとジャンプ。
+
+## Carbon Cutter
+
+Hardmode Forgeで、Silk + Gelを素材にしてCarbon Fiberをクラフト。
+
+Hardmode Anvilで、Carbon Fiber + Soul of Frightを素材にしてCarbon Cutterをクラフト。
+
+性能は現行のArkhalisと同等。
+
+振るとランダムな方向に赤いレーザーを飛ばす。
+
+レーザーには弱い光源効果があり。
+
+レーザーのダメージ・ノックバックは控えめ。
+
+## Deadeye
+
+Dark Shard + Soul of Sightでクラフト。
+
+基礎クリティカル率4%。
+
+攻撃をヒットさせた敵に専用デバフ「Deadeye’s Mark」（仮称）を付与。
+
+Deadeye's Markには蓄積値があり、1~9まで、攻撃をヒットさせるたびに段階的に上昇する。
+
+Deayeye's Markの蓄積値が増えるごとにDeadeyeによる攻撃のクリティカル率が4%ずつ上昇する。最大で40%。
+
+デバフ状態の敵はHunter Potionを飲んだ時のように緑色にマークされ、敵の頭上には目が表示される。
+
+Deadeye's Markの蓄積値が1~8の時は半分開いた目、蓄積値が最大の9の時は見開かれた目が表示される。
+
+このデバフは最大で3秒なので、連続で攻撃をヒットさせても効果時間が3秒を超えることはない。
 
 ## Tidal Wiper
 
@@ -162,6 +206,16 @@ Kodachi + Ectoplasmでクラフト。
 
 某STGに登場するキャラの愛刀のひとつをモチーフにした武器。
 
-少し強化されたArkhalis + 一定間隔で射出されるノックバック高めの斬撃。
+少し強化されたArkhalis + 一定間隔で射出される短めの斬撃。
 
 *Cuts through hesitation itself.*
+
+# おまけ
+
+## Carbon Fishing Rod
+
+Carbon Cutterを作るために用意したCarbon Fiber + Magic Stringからクラフト。
+
+釣りパワー40%。釣り糸が切れない。エサを消費する確率を減らす。
+
+攻略のお供にどうぞ。
