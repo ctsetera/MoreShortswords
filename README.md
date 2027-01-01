@@ -94,7 +94,9 @@ Demonite Barでクラフト。刺突をヒットさせると、追加で斬撃�
 
 Crimtane Barでクラフト。デバフ「Blood Butchered」を付与。
 
-血塗られた骨すき包丁。骨すき包丁は英語で「Boning knife」。「Boner」はスラングで**アレ**な意味があるので子供は検索しないように。
+血塗られた骨すき包丁。骨すき包丁は英語で「Boning knife」。
+
+「Boner」はスラングで**アレ**な意味があるので子供は検索しないように。
 
 *It's a boning knife. What did you think it was?*
 
