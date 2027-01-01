@@ -201,7 +201,3 @@ Kodachi + Ectoplasmでクラフト。
 少し強化されたArkhalis + 一定間隔で射出される短めの斬撃。
 
 *Cuts through hesitation itself.*
-
-釣りパワー40%。釣り糸が切れない。エサを消費する確率を減らす。
-
-攻略のお供にどうぞ。
