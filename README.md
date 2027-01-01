@@ -80,7 +80,7 @@ Butterfly Knifeという名前だが、柄と鍔にあたる部分には蝶が�
 
 旅商人 or 新月のスケルトン商人から購入。
 
-性能はTerragrimと同等。
+性能は旧Arkhalisと同等。
 
 ## Resonance Rapier
 
@@ -106,17 +106,15 @@ Spider Fang ＋ Soul of Nightでクラフト。
 
 右クリックで下切り。
 
-下切りのクールタイムはそれなりにある。
-
 下切りをヒットさせるとジャンプ。
 
-## Carbon Cutter
+*No mind to think. Only a nail to swing.*
 
-Hardmode Forgeで、Silk + Gelを素材にしてCarbon Fiberをクラフト。
+## Prime Saw
 
-Hardmode Anvilで、Carbon Fiber + Soul of Frightを素材にしてCarbon Cutterをクラフト。
+スケルトロンプライムのチェーンソーの腕から100%ドロップ。
 
-性能はArkhalisと同等。
+Saw Bladeに純粋なダメージ強化を施したネタ武器。
 
 ## Deadeye
 
@@ -203,12 +201,6 @@ Kodachi + Ectoplasmでクラフト。
 少し強化されたArkhalis + 一定間隔で射出される短めの斬撃。
 
 *Cuts through hesitation itself.*
-
-# おまけ
-
-## Carbon Fishing Rod
-
-Carbon Cutterを作るために用意したCarbon Fiber + Magic Stringからクラフト。
 
 釣りパワー40%。釣り糸が切れない。エサを消費する確率を減らす。
 
