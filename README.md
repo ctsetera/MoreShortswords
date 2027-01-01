@@ -120,19 +120,23 @@ Saw Bladeに純粋なダメージ強化を施したネタ武器。
 
 Dark Shard + Soul of Sightでクラフト。
 
-基礎クリティカル率4%。
+クリティカル率4%。
 
 攻撃をヒットさせた敵に専用デバフ「Deadeye’s Mark」（仮称）を付与。
 
 Deadeye's Markには蓄積値があり、1~9まで、攻撃をヒットさせるたびに段階的に上昇する。
 
-Deayeye's Markの蓄積値が増えるごとにDeadeyeによる攻撃のクリティカル率が4%ずつ上昇する。最大で40%。
+Deayeye's Markの蓄積値が増えるごとにDeadeyeによる攻撃のクリティカル率が基礎クリティカル%ずつ上昇する。
+
+Modifierがない状態で最大40%・クリティカル率が最大になるModifierで最大90%まで上昇する。
 
 デバフ状態の敵はHunter Potionを飲んだ時のように緑色にマークされ、敵の頭上には目が表示される。
 
 Deadeye's Markの蓄積値が1~8の時は半分開いた目、蓄積値が最大の9の時は見開かれた目が表示される。
 
 このデバフは最大で3秒なので、連続で攻撃をヒットさせても効果時間が3秒を超えることはない。
+
+*The longer you stare, the clearer the weakness becomes.*
 
 ## Tidal Wiper
 
@@ -142,15 +146,7 @@ Duke Fishronから確率でドロップ。
 
 某TPSゲームの短射程武器をモチーフにした武器。
 
-*Tap to slash, hold to unleash a charged slash.*  
-
-| フレーバーテキスト | ニュアンス |
-|---|---|
-| You're looking fresh! | ○○してるね！ |
-| Stay fresh! | 初代○○○への直接的なオマージュ |
-| Now that's fresh! | こいつは○○してるぜ！ |
-| A fresh take on swordsmanship. | 剣術の新しい形。freshを使った言葉遊び |
-| Fresh from the depths. | 深海から届いたばかり。フィッシュロンとスプラのダブルミーニング |
+*You're looking fresh!*
 
 ```
 テラリアの設定・野獣の爪等のオート攻撃アクセによるオート攻撃は無効。
